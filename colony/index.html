@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./shell.css?v=c78da96b27">
+<link rel="stylesheet" href="./shell.css?v=3bb7c911ca">
 <style>
 :root{--bg:#1b2129;--panel:#242c36;--ink:#e6e1d6;--dim:#8d96a3;--acc:#e8a84a;--hi:#4fd6e0;--bad:#d0634f;--line:#38424f}
 #stage{background:#14181e}
@@ -107,21 +107,19 @@ html.hull[data-gal="3"]{--bg:#182120;--panel:#232e2b;--line:#394a41;--clamp:#718
 html.hull[data-gal="4"]{--bg:#1b1926;--panel:#282536;--line:#413b58;--clamp:#8a62b8;--plate:#2a2739;--bay:#1e1c2a;--bayl:#2d293c}
 #hull{display:none}
 .hull[data-gal="0"] #hull{border-image-source:url(sprites/hull_0.png?v=1)}.hull[data-gal="1"] #hull{border-image-source:url(sprites/hull_1.png?v=1)}.hull[data-gal="2"] #hull{border-image-source:url(sprites/hull_2.png?v=1)}.hull[data-gal="3"] #hull{border-image-source:url(sprites/hull_3.png?v=1)}.hull[data-gal="4"] #hull{border-image-source:url(sprites/hull_4.png?v=1)}
-.hull #hull{display:block;position:absolute;inset:0;pointer-events:none;border-style:solid;border-width:38px 44px;border-image-slice:38 44;image-rendering:pixelated;filter:saturate(.8) brightness(.85)}
+.hull #hull{display:block;position:absolute;inset:0;pointer-events:none;border-style:solid;border-width:19px 22px;border-image-slice:38 44;image-rendering:pixelated;filter:saturate(.4) brightness(.62)} 
 .hull #stage{border-bottom-width:0}
-.hull .stage-hud{top:18px;left:25px;right:25px}.hull #side{left:25px;top:54px}.hull #zoom{right:21px;bottom:18px}
+.hull .stage-hud{top:14px;left:18px;right:18px}.hull #side{left:18px;top:52px}.hull #zoom{right:14px;bottom:13px}
 
-.hull .slot::before,.hull #tabs .tb::before{content:'';position:absolute;inset:0;max-width:none;max-height:none;pointer-events:none;background:linear-gradient(var(--clamp) 0 0) 0 0/5px 1px,linear-gradient(var(--clamp) 0 0) 0 0/1px 5px,linear-gradient(var(--clamp) 0 0) 100% 0/5px 1px,linear-gradient(var(--clamp) 0 0) 100% 0/1px 5px,linear-gradient(var(--clamp) 0 0) 0 100%/5px 1px,linear-gradient(var(--clamp) 0 0) 0 100%/1px 5px,linear-gradient(var(--clamp) 0 0) 100% 100%/5px 1px,linear-gradient(var(--clamp) 0 0) 100% 100%/1px 5px;background-repeat:no-repeat}
+.hull #tabs .tb.on::before{content:'';position:absolute;inset:0;max-width:none;max-height:none;pointer-events:none;background:linear-gradient(var(--clamp) 0 0) 0 0/5px 1px,linear-gradient(var(--clamp) 0 0) 0 0/1px 5px,linear-gradient(var(--clamp) 0 0) 100% 0/5px 1px,linear-gradient(var(--clamp) 0 0) 100% 0/1px 5px,linear-gradient(var(--clamp) 0 0) 0 100%/5px 1px,linear-gradient(var(--clamp) 0 0) 0 100%/1px 5px,linear-gradient(var(--clamp) 0 0) 100% 100%/5px 1px,linear-gradient(var(--clamp) 0 0) 100% 100%/1px 5px;background-repeat:no-repeat}
 .hull .slot{background:var(--plate)}.hull .slot .gi.empty{border-color:transparent}
 .hull .dz .grid .cell{background:var(--bay);border-color:var(--bayl)}
 .hull .dz .grid .cell[style]{background:var(--plate);border-color:color-mix(in srgb,var(--tc) 50%,var(--line))}
-.hull .sq{justify-content:center;opacity:1;color:#c9a877;font-size:9px}.hull .sq::before,.hull .sq::after{content:'';flex:1;height:3px;background:var(--plate);border:solid var(--line);border-width:1px 0}
-.hull .sq span{padding:3px 12px;background:var(--plate);border:1px solid var(--line);border-left:3px solid var(--clamp);border-right:3px solid var(--clamp)}
-.hull .row,.hull .pcard{background:var(--plate);border-left:2px solid var(--clamp)}
+.hull .row,.hull .pcard{background:var(--plate)}
 .hull #tabs button,.hull #tabs button.on{border-image:none;border:1px solid var(--line);background:var(--plate);padding:4px 4px 5px;min-height:60px}
 .hull #tabs.many button{min-height:54px}
-.hull #tabs button.on{background:linear-gradient(color-mix(in srgb,var(--clamp) 45%,var(--plate)),var(--plate));border-color:var(--clamp)}
-.hull #bar{border-bottom-color:var(--clamp)}.hull .btn:not(.ghost):disabled,.hull .slot .up:disabled{background:var(--plate);color:var(--dim)}
+.hull #tabs button.on{background:color-mix(in srgb,var(--clamp) 18%,var(--plate))}
+.hull .btn:not(.ghost):disabled,.hull .slot .up:disabled{background:var(--plate);color:var(--dim)}
 @media (max-height:740px){.hull #tabs button,.hull #tabs button.on{min-height:54px}}
 
 @media (min-aspect-ratio:3/4) and (min-height:500px){
@@ -155,6 +153,6 @@ html.hull[data-gal="4"]{--bg:#1b1926;--panel:#282536;--line:#413b58;--clamp:#8a6
 <div id="stage"><canvas id="cv"></canvas><i id="hull"></i><div class="stage-hud"><span><span id="lv"></span><i id="need"></i></span><span id="st"></span></div><button id="zoom" aria-label="Zoom">1×</button><div id="side"><button id="boosts" aria-label="Boosts" hidden><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M4 0h3v1H6v1H5v1h3v1H7v1H6v1H5v1H4v1H3V6h1V5H2V4h1V2h1z"/></svg><i>BOOST</i></button><button id="drops" aria-label="Idle drops"><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 0h7v1h1v7H0V1h1zm0 1v2h7V1zm0 3v3h7V4zm3-1h1v2H4z"/></svg><i>DROPS</i></button><button id="planets" aria-label="Bonus planets" hidden><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h3v1h-3zM2 1h5v1h-5zM0 2h1v1h-1zM2 2h5v1h-5zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h7v1h-7zM2 6h5v1h-5zM3 7h3v1h-3z"/></svg><i>PLANETS</i></button></div></div>
 <div id="panel"></div>
 <nav id="tabs"></nav>
-<script type="module" src="./game.js?v=c78da96b27"></script>
+<script type="module" src="./game.js?v=3bb7c911ca"></script>
 </body>
 </html>
