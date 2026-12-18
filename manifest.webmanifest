@@ -1,6 +1,6 @@
 {
   "name": "Idle Space Miner",
-  "short_name": "Space Miner",
+  "short_name": "Idle Space Miner",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
