@@ -3,7 +3,7 @@
 <head>
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
-<script>{const B='6b72f537f1';let away=0;const up=()=>fetch('./v.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const v=t.trim();if(/^[0-9a-f]{10}$/.test(v)&&v!==B&&!location.search.includes(v))location.replace('./?v='+v)}).catch(()=>{});up();document.addEventListener('visibilitychange',()=>{if(document.hidden)away=Date.now();else if(away&&Date.now()-away>6e4)up()})}</script>
+<script>{const B='57b0ab55f2';let away=0;const up=()=>fetch('./v.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const v=t.trim();if(/^[0-9a-f]{10}$/.test(v)&&v!==B&&!location.search.includes(v))location.replace('./?v='+v)}).catch(()=>{});up();document.addEventListener('visibilitychange',()=>{if(document.hidden)away=Date.now();else if(away&&Date.now()-away>6e4)up()})}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#1b2129">
 <title>Idle Space Miner</title>
@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"> 
-<link rel="stylesheet" href="./shell.css?v=6b72f537f1">
+<link rel="stylesheet" href="./shell.css?v=57b0ab55f2">
 <style>
 :root{--lamp:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff9a7a' d='M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM1 1h1v1h-1zM2 2h1v1h-1zM3 3h1v1h-1zM4 4h1v1h-1zM5 5h1v1h-1zM6 6h1v1h-1zM7 7h1v1h-1z'/%3E%3Cpath fill='%23e8503c' d='M2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM7 6h1v1h-1z'/%3E%3C/svg%3E") center/100% 100% no-repeat;--pip:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7' shape-rendering='crispEdges'%3E%3Cpath fill='%2312161c' d='M3 0h1v1h-1zM2 1h1v1h-1zM4 1h1v1h-1zM1 2h1v1h-1zM5 2h1v1h-1zM0 3h1v1h-1zM6 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM3 6h1v1h-1z'/%3E%3Cpath fill='%23ff8a6e' d='M3 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1z'/%3E%3Cpath fill='%23f0503c' d='M4 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM3 5h1v1h-1z'/%3E%3C/svg%3E") center/100% 100% no-repeat;--bg:#1b2129;--panel:#242c36;--ink:#e6e1d6;--dim:#8d96a3;--acc:#e8a84a;--hi:#4fd6e0;--bad:#d0634f;--line:#38424f}
 #stage{background:#14181e}
@@ -51,7 +51,7 @@
 .dz .grid .cell[style]{border-color:color-mix(in srgb,var(--tc) 50%,var(--line))}
 .dz .grid .cell svg{width:76%;height:76%}
 .cell.drop,.slot.drop{background:#2a3440;outline:1px solid var(--tc,#5a6b7d)}
-.buy{flex-wrap:nowrap}.btn:not(.ghost),.slot .up{border:1px solid #0006;box-shadow:inset 0 1px 0 #fff5,inset 0 -2px 0 #0003;letter-spacing:1px;font-weight:700}.btn:not(.ghost):disabled,.slot .up:disabled{box-shadow:inset 0 1px 0 #ffffff14,inset 0 -2px 0 #0003}.btn:disabled .ci{opacity:.45;filter:grayscale(.7)} .buy .btn{flex:1 1 0;min-height:38px}.buy .btn.au{flex:0 0 84px;width:84px;min-width:0;white-space:nowrap;padding:2px 6px;font-size:9px;line-height:1.1}.buy .btn.au small{font-size:8px}
+.buy{flex-wrap:nowrap}.buy .buyb.btn{border-color:color-mix(in srgb,var(--acc) 75%,#000)}.buy .buyb.btn:disabled{border-color:var(--line);box-shadow:none} .btn:not(.ghost),.slot .up{border:1px solid #0006;box-shadow:inset 0 1px 0 #fff5,inset 0 -2px 0 #0003;letter-spacing:1px;font-weight:700}.btn:not(.ghost):disabled,.slot .up:disabled{box-shadow:inset 0 1px 0 #ffffff14,inset 0 -2px 0 #0003}.btn:disabled .ci{opacity:.45;filter:grayscale(.7)} .buy .btn{flex:1 1 0;min-height:38px}.buy .btn.au{flex:0 0 84px;width:84px;min-width:0;white-space:nowrap;padding:2px 6px;font-size:9px;line-height:1.1}.buy .btn.au small{font-size:8px}
 .rows{display:flex;flex-direction:column;gap:3px}
 .rows .row{padding:3px 6px;line-height:1.15}.rows .row .btn{min-width:72px;min-height:28px}
 .rows .row .t,.rows .row .s{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -168,6 +168,6 @@ background:var(--bolt) 3px 5px/2px 2px,var(--bolt) 3px calc(100% - 5px)/2px 2px,
 <div id="stage"><canvas id="cv"></canvas><canvas id="hull"></canvas><div class="stage-hud"><span><span id="lv"></span><i id="need"></i></span><span id="st"></span></div><button id="zoom" aria-label="Zoom">1×</button><div id="side"><button id="boosts" aria-label="Boosts" hidden><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M4 0h3v1H6v1H5v1h3v1H7v1H6v1H5v1H4v1H3V6h1V5H2V4h1V2h1z"/></svg><i>BOOST</i></button><button id="drops" aria-label="Idle drops"><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 0h7v1h1v7H0V1h1zm0 1v2h7V1zm0 3v3h7V4zm3-1h1v2H4z"/></svg><i>DROPS</i></button><button id="planets" aria-label="Bonus planets" hidden><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h3v1h-3zM2 1h5v1h-5zM0 2h1v1h-1zM2 2h5v1h-5zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h7v1h-7zM2 6h5v1h-5zM3 7h3v1h-3z"/></svg><i>PLANETS</i></button></div></div>
 <div id="panel"></div>
 <nav id="tabs"></nav>
-<script type="module" src="./game.js?v=6b72f537f1"></script>
+<script type="module" src="./game.js?v=57b0ab55f2"></script>
 </body>
 </html>
