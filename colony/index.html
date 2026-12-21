@@ -3,7 +3,7 @@
 <head>
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
-<script>{const B='b85ec634d9';let away=0;const go=v=>{const t=()=>{if(globalThis.__booted&&document.querySelector('.sheet,#splash'))return setTimeout(t,1000);globalThis.__updating=1;location.replace('./?v='+v)};t()};const up=()=>fetch('./v.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const v=t.trim();if(/^[0-9a-f]{10}$/.test(v)&&v!==B&&!location.search.includes(v)){go(v);return true}return false}).catch(()=>false);globalThis.__upd=up();document.addEventListener('visibilitychange',()=>{if(document.hidden)away=Date.now();else if(away&&Date.now()-away>6e4)up()})}</script>
+<script>{const B='371d2fccb7';let away=0;const go=v=>{const t=()=>{if(globalThis.__booted&&document.querySelector('.sheet,#splash'))return setTimeout(t,1000);globalThis.__updating=1;location.replace('./?v='+v)};t()};const up=()=>fetch('./v.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const v=t.trim();if(/^[0-9a-f]{10}$/.test(v)&&v!==B&&!location.search.includes(v)){go(v);return true}return false}).catch(()=>false);globalThis.__upd=up();document.addEventListener('visibilitychange',()=>{if(document.hidden)away=Date.now();else if(away&&Date.now()-away>6e4)up()})}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#14152B">
 <style>html{background:#14152B}</style>
@@ -13,8 +13,16 @@
 <link rel="apple-touch-icon" href="../icon-180.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"> 
-<link rel="stylesheet" href="./shell.css?v=b85ec634d9">
+
+<link rel="preload" href="./splash/fonts/plex400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./splash/fonts/plex600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./splash/fonts/vt323.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'IBM Plex Mono';font-weight:400;font-display:block;src:url(./splash/fonts/plex400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-weight:600;font-display:block;src:url(./splash/fonts/plex600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'VT323';font-weight:400;font-display:block;src:url(./splash/fonts/vt323.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<link rel="stylesheet" href="./shell.css?v=371d2fccb7">
 <style>
 :root{--lamp:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff9a7a' d='M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM1 1h1v1h-1zM2 2h1v1h-1zM3 3h1v1h-1zM4 4h1v1h-1zM5 5h1v1h-1zM6 6h1v1h-1zM7 7h1v1h-1z'/%3E%3Cpath fill='%23e8503c' d='M2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM7 6h1v1h-1z'/%3E%3C/svg%3E") center/100% 100% no-repeat;--pip:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7' shape-rendering='crispEdges'%3E%3Cpath fill='%2312161c' d='M3 0h1v1h-1zM2 1h1v1h-1zM4 1h1v1h-1zM1 2h1v1h-1zM5 2h1v1h-1zM0 3h1v1h-1zM6 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM3 6h1v1h-1z'/%3E%3Cpath fill='%23ff8a6e' d='M3 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1z'/%3E%3Cpath fill='%23f0503c' d='M4 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM3 5h1v1h-1z'/%3E%3C/svg%3E") center/100% 100% no-repeat;--bg:#1b2129;--panel:#242c36;--ink:#e6e1d6;--dim:#8d96a3;--acc:#e8a84a;--hi:#4fd6e0;--bad:#d0634f;--line:#38424f}
 #stage{background:#14181e}
@@ -100,7 +108,7 @@
 .gain{position:fixed;z-index:24;pointer-events:none;text-align:center;font:600 9px/1 var(--font);text-shadow:0 1px #000;animation:gain .6s ease-out both}@keyframes gain{0%{opacity:0;transform:translateY(5px)}30%{opacity:.9;transform:none}100%{opacity:0;transform:translateY(-4px)}}@media (prefers-reduced-motion:reduce){.gain{display:none}}
 .pop .ci{width:16px;height:16px;margin:0 5px 0 0;vertical-align:-3px;image-rendering:pixelated}
 
-#splash.art{display:block;padding:0;background:linear-gradient(var(--a) 25%,var(--b) 75%)}
+#splash.art{display:block;padding:0;background:linear-gradient(var(--a,#14152B) 25%,var(--b,#2C2431) 75%)}
 #splash.art .pic{position:absolute;left:50%;bottom:0;height:min(100%,177.78vw);aspect-ratio:9/16;transform:translateX(-50%);object-fit:cover;-webkit-mask:linear-gradient(#0000,#000 14%,#000 92%,#0000);mask:linear-gradient(#0000,#000 14%,#000 92%,#0000)}
 #splash.art .ttl{position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 5dvh);width:min(74vw,360px);transform:translateX(-50%)}
 #splash.art img{opacity:0}#splash.art img.in{opacity:1;transition:opacity .25s}#splash.art.again img.in{transition:none}#splash.art .ld{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 5dvh);text-align:center;font:600 13px/1.3 var(--font);color:#f3ead8;text-shadow:0 1px 0 #000,0 0 8px #000}
@@ -228,9 +236,11 @@ background:var(--bolt) 3px 5px/2px 2px,var(--bolt) 3px calc(100% - 5px)/2px 2px,
   const sp = document.getElementById('splash'), [f, a, b] = pick('ritual.splash.art', ART), V = '?v=3', jpg = n => './splash/' + n + '.jpg' + V;
  
   const kept = async u => { const c = await caches.open('ritual-splash' + V), hit = await c.match(u); if (hit) return hit; const r = await fetch(u); if (!r.ok) throw r.status; await c.put(u, r.clone()); return r; };
-  const show = (el, u) => { el.onload = () => el.classList.add('in'); if (typeof caches === 'undefined') el.src = u; else kept(u).then(r => r.blob()).then(x => { el.src = URL.createObjectURL(x); }).catch(() => { el.src = u; }); };
+  const show = (el, u) => new Promise(ok => { el.onload = () => (el.decode ? el.decode() : Promise.resolve()).catch(() => {}).then(ok); el.onerror = ok; if (typeof caches === 'undefined') el.src = u; else kept(u).then(r => r.blob()).then(x => { el.src = URL.createObjectURL(x); }).catch(() => { el.src = u; }); });
   if (again) sp.classList.add('again');
-  sp.style.setProperty('--a', a); sp.style.setProperty('--b', b); show(sp.querySelector('.pic'), jpg(f)); show(sp.querySelector('.ttl'), './splash/title.png' + V);
+  sp.style.setProperty('--a', a); sp.style.setProperty('--b', b);
+  const els = [sp.querySelector('.pic'), sp.querySelector('.ttl')]; 
+  Promise.all([show(els[0], jpg(f)), show(els[1], './splash/title.png' + V)]).then(() => els.forEach(el => el.classList.add('in')));
   if (typeof caches !== 'undefined') setTimeout(() => ART.forEach(x => kept(jpg(x[0])).catch(() => {})), 6e3);
   sp.querySelector('span').textContent = pick('ritual.splash.line', LINES) + '...';
 }
@@ -239,6 +249,6 @@ background:var(--bolt) 3px 5px/2px 2px,var(--bolt) 3px calc(100% - 5px)/2px 2px,
 <div id="stage"><canvas id="cv"></canvas><canvas id="hull"></canvas><div class="stage-hud"><span><span id="lv"></span><i id="need"></i></span><span class="rt"><span id="st"></span><i id="debt" role="button" aria-label="Debt statement"></i></span></div><button id="zoom" aria-label="Zoom">1×</button><nav id="galsw" aria-label="Galaxies"></nav><div id="ixfx"></div><button id="ix" aria-label="Incident" hidden></button><div id="comms" role="status" hidden></div><div id="side"><button id="boosts" aria-label="Boosts" hidden><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M4 0h3v1H6v1H5v1h3v1H7v1H6v1H5v1H4v1H3V6h1V5H2V4h1V2h1z"/></svg><i>BOOST</i></button><button id="drops" aria-label="Idle drops"><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 0h7v1h1v7H0V1h1zm0 1v2h7V1zm0 3v3h7V4zm3-1h1v2H4z"/></svg><i>DROPS</i></button><button id="planets" aria-label="Bonus planets" hidden><svg viewBox="0 0 9 8" width="18" height="16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h3v1h-3zM2 1h5v1h-5zM0 2h1v1h-1zM2 2h5v1h-5zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h7v1h-7zM2 6h5v1h-5zM3 7h3v1h-3z"/></svg><i>PLANETS</i></button></div></div>
 <div id="panel"></div>
 <nav id="tabs"></nav>
-<script type="module" src="./game.js?v=b85ec634d9"></script>
+<script type="module" src="./game.js?v=371d2fccb7"></script>
 </body>
 </html>
